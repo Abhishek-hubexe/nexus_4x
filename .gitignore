@@ -16,6 +16,8 @@
 # misc
 .DS_Store
 *.pem
+* exe
+"plan exe"
 
 # debug
 npm-debug.log*
