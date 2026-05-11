@@ -35,9 +35,11 @@ export default function EditableText({ id, initialValue, className = "", as: Tag
     return <Tag className={className}>{localText}</Tag>;
   }
 
+  const Component = Tag as any;
+
   return (
-    <Tag
-      ref={elementRef as any}
+    <Component
+      ref={elementRef}
       contentEditable
       suppressContentEditableWarning
       onBlur={handleBlur}
@@ -45,6 +47,6 @@ export default function EditableText({ id, initialValue, className = "", as: Tag
       title="Click to edit text"
     >
       {localText}
-    </Tag>
+    </Component>
   );
 }

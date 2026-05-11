@@ -77,7 +77,6 @@ async function main() {
       { userId: user1.id, sessionId: session2.id },
       { userId: user3.id, sessionId: session2.id },
     ],
-    skipDuplicates: true,
   });
 
   console.log('Database seeded successfully.');

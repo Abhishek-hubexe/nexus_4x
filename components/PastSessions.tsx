@@ -191,7 +191,7 @@ export default function PastSessions() {
                            <ImageIcon size={14} /> Experience Gallery
                          </h4>
                          <div className="grid grid-cols-3 gap-3">
-                           {selectedSession.gallery?.map((img, i) => (
+                           {selectedSession.gallery?.map((img: string, i: number) => (
                              <div key={i} className="aspect-square rounded-xl overflow-hidden border border-border group/img relative">
                                <Image 
                                  src={img} 
