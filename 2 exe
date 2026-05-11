@@ -1,0 +1,141 @@
+2.1 Club Leads/Team Page
+
+Displays:
+
+Club Lead profiles with:
+
+Profile photo (circular)
+Name and role
+Brief bio
+Social links (if applicable)
+
+
+Organized by role (President, Vice-President, Leads, etc.)
+
+
+Layout: Grid with 3-4 profiles per row (responsive)
+Design: Card-based with consistent spacing
+
+2.2 Club Story/Journey Page
+
+Content:
+
+Founding story
+Key milestones
+Achievements
+Impact metrics (members, sessions held, etc.)
+
+
+Visual Layout:
+
+Vertical timeline on desktop, collapsible on mobile
+Images/icons for each milestone
+Narrative text with professional typography
+
+
+Design: Inspiring, professional, with good visual hierarchy
+
+2.3 Smart QR-Based Attendance System
+Option A: Scannable QR Portal
+
+QR Code Display:
+
+Generate unique QR per session
+QR code links to: attendance.clubsite.com/session/[session-id]
+Displayed at session venue and online
+
+
+Attendance Portal (When QR is scanned):
+
+Clean form with:
+
+Student Name (text input)
+Student ID (text input)
+Session dropdown (pre-selected if from QR)
+Submit button
+
+
+Success message: "Attendance marked for [session]"
+Unique entry validation (prevent duplicate attendance)
+Mobile-optimized responsive design
+
+
+
+Option B: Direct Session Link
+
+Generate unique session link: attendance.clubsite.com/session/[session-id]
+Student clicks link (shared in WhatsApp/email)
+Same attendance form as above
+
+Implementation Details:
+
+Backend: Store attendance with timestamp, name, ID, session
+Validation:
+
+Session must be active/ongoing
+Check for duplicate entries (same ID + session)
+Optional: QR scans within time window only
+
+
+Frontend:
+
+Real-time form submission
+Loading state while processing
+Error handling with user-friendly messages
+
+
+
+2.4 Sessions Overview Page
+
+Displays:
+
+All sessions in a list/grid
+Each session shows:
+
+Session title
+Date and time
+Duration
+Session type (category)
+Description
+Attendance count (for members)
+"Mark Attendance" button (if ongoing)
+
+
+
+
+Filters: By session type (Hackathon, Seminar, Workshop, Regular Talk, Meeting)
+Design: Card-based, sortable by date
+
+2.5 Session Classification
+Create 5 session types with distinct visual identifiers:
+
+🎯 Hackathon: Competitive coding, full-day events
+📚 Seminar: Expert talks, knowledge sharing (1-2 hours)
+🛠️ Workshop: Hands-on learning, skill building
+💬 Regular Talk: Regular club discussions (30 mins - 1 hour)
+👥 Meeting: Team sync, club planning
+
+2.6 Club Members Directory
+
+Display:
+
+List or grid of all club members
+Each member card shows:
+
+Member name
+Member ID
+Profile picture (optional)
+Role/year
+Unique QR code (generated from member ID)
+
+
+
+
+Features:
+
+Search by name or ID
+Filter by role/year
+Download member QR code
+
+
+Design: Consistent with overall theme

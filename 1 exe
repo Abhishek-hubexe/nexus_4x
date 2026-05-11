@@ -1,0 +1,138 @@
+PHASE 1: PUBLIC LANDING SITE
+1.1 Boot Sequence & Landing Page
+
+Boot Animation: Clean, professional loading screen with club logo
+
+Smooth fade-in transitions
+Minimalist design (avoid cluttered animations)
+Display loading progress subtly
+Total duration: 2-3 seconds
+
+
+Hero Section: Eye-catching landing page with vibrant color scheme
+
+Full-width hero with club branding
+Call-to-action button: "Join Our Club"
+Smooth scroll navigation indicators
+
+
+
+1.2 Page Sections (in order)
+A. What We Do
+
+Content: Clear explanation of club activities
+Visual Layout:
+
+3-4 category cards with icons
+Brief description under each
+Hover effects with subtle animations
+
+
+Design: Consistent spacing, professional typography
+
+B. Our Future Vision
+
+Content: Club's roadmap and goals
+Visual Layout:
+
+Timeline component showing future milestones
+Or horizontal card layout with vision pillars
+Inspirational imagery/icons
+
+
+Design: Motivational copy with elegant styling
+
+C. Social Profile Links (Working Links)
+
+Link Destinations:
+
+Instagram: [Your Club Instagram URL]
+WhatsApp: [Your Club WhatsApp Group Link]
+GitHub: [Your Club GitHub Profile]
+LinkedIn: [Your Club LinkedIn Page]
+
+
+Design:
+
+Social icons in footer or dedicated section
+Hover effects (scale, color change)
+Open in new tab
+Consistent icon sizing and spacing
+
+
+
+D. Next Session Reminder
+
+Content: Countdown timer to next session
+
+Display: "[Days] Days [Hours]:[Minutes] remaining"
+Prominent placement (sidebar or sticky header)
+Auto-update every second
+
+
+Design: Eye-catching color to stand out
+
+E. Past Sessions Overview
+
+Content: Gallery/grid of past sessions
+
+Session thumbnail with date
+Session title and brief description
+Clickable cards showing more details
+
+
+Design:
+
+Grid layout (3-4 columns on desktop, responsive)
+Hover effects revealing more info
+Filter by session type
+
+
+
+F. Call-to-Action Buttons
+
+Buttons:
+
+"Join the Developer Club" → leads to signup/membership form
+"Explore Sessions" → scrolls to sessions section
+
+
+Design:
+
+Prominent, vibrant colors
+Hover animations
+Clear visual hierarchy
+
+
+
+1.3 Color Scheme (60-30-10 Rule)
+
+60% (Primary Background): Light neutral color (off-white, light gray, or very light primary shade)
+30% (Secondary): Your vibrant primary color (e.g., neon blue, electric purple, vibrant cyan)
+10% (Accent): Complementary bright color (e.g., neon pink, bright orange, lime green)
+
+1.4 Typography Standards
+
+Headers: Bold, sans-serif (e.g., 2rem, 1.8rem for main headings)
+Subheaders: Medium weight (1.4rem, 1.2rem)
+Body Text: Regular weight, 1rem, line-height 1.6
+Consistency: Same font family throughout
+Alignment: Left-aligned or center-aligned with clear hierarchy
+
+1.5 Design Standards
+
+Spacing: Consistent padding/margins (8px grid system)
+UI Elements:
+
+Rounded corners (8px-16px radius) for modern feel
+Subtle shadows for depth
+Smooth transitions (0.3s-0.5s)
+Card-based layouts with hover lift effects
+
+
+Responsiveness: Mobile-first, works on all devices
+Visual Polish:
+
+Smooth gradients where appropriate
+Consistent border styling
+Icon alignment and sizing

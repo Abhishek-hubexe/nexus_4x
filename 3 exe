@@ -1,0 +1,257 @@
+PHASE 3: ADMIN DASHBOARD
+3.1 Admin Portal Access
+
+Authentication:
+
+Login page with email/ID and password
+Admin-only access
+Session persistence (remember admin for extended period)
+
+
+
+3.2 Dashboard Home (Main View)
+
+Layout: Clean, professional dashboard with vibrant accents
+Key Metrics (Top section):
+
+Total members
+Total sessions held
+Average attendance rate
+Upcoming sessions
+
+
+Design: KPI cards with icons, vibrant color highlights, subtle shadows
+
+3.3 Session Management
+
+Add New Session:
+
+Form fields:
+
+Session title
+Session type (dropdown)
+Date and time
+Duration
+Description
+Location
+Slides/Resources (file upload)
+Images (file upload, multi-select)
+External links (Zoom, Meet, etc.)
+
+
+Submit button with confirmation
+Success notification
+
+
+Edit Past Sessions:
+
+Search and select session from list
+Update any field
+Add resources/images after session
+Save changes
+
+
+Session List View:
+
+Table with columns: Title, Date, Type, Attendance Count, Actions
+Edit/Delete/View buttons
+Sort and filter options
+
+
+
+3.4 Attendance Data Management
+
+Attendance View:
+
+Table displaying:
+
+Member name
+Member ID
+Session attended
+Check-in time
+Status (Present/Absent)
+
+
+Filter by session, date range, member
+Export to CSV/Excel
+Manual attendance entry/correction
+Bulk operations (mark multiple as present/absent)
+
+
+
+3.5 QR Code Generation & Management
+
+QR Management Panel:
+
+Generate QR for new sessions:
+
+Input session ID/name
+Display generated QR code
+Download QR as PNG
+
+
+Member QR codes:
+
+View all member QRs
+Regenerate if needed
+Download individual or bulk member QRs
+
+
+QR code preview with size options
+
+
+
+3.6 Attendance Analytics
+
+Dashboard Charts:
+
+Line Chart: Attendance trend over time (by session/month)
+Pie Chart: Attendance distribution by session type
+Bar Chart: Top sessions by attendance
+Statistics:
+
+Average attendance per session
+Total attendance count
+Attendance rate percentage
+Member participation rate
+
+
+
+
+Export: Charts and data export options
+Advanced Analytics (Optional):
+
+Attendance by member (identify regular vs irregular)
+Session-wise comparison
+Time-based analysis (attendance by day of week)
+
+
+
+3.7 Single-Click Edit Mode
+
+Global Edit Toggle:
+
+"Enable Edit Mode" button in admin header
+When activated:
+
+Make all text fields editable inline
+Add delete buttons to sections
+Allow drag-and-drop reordering
+Show color scheme editor
+Font size/style adjusters
+Image upload from dashboard
+
+
+
+
+Editable Elements:
+
+Club name, description
+All landing page sections
+Social media links
+Session types and labels
+Color scheme (60-30-10 presets or custom picker)
+Typography settings
+Navigation menu items
+
+
+Real-Time Preview:
+
+Live update of changes across the site
+Side-by-side preview panel (desktop)
+
+
+Save & Publish:
+
+Save button with auto-backup
+Publish to live site
+Revert to previous version (version history)
+
+
+
+3.8 Admin Dashboard Design Standards
+
+Color: Vibrant primary color for accents, professional background
+Typography: Same as public site, enhanced readability for data
+Layout:
+
+Sidebar navigation (collapsible on mobile)
+Top header with user info and logout
+Main content area with consistent spacing
+
+
+Data Tables:
+
+Striped rows, hover highlighting
+Sortable headers
+Pagination for large datasets
+
+
+Forms:
+
+Clear labels
+Organized into sections
+Helpful tooltips
+Validation feedback
+
+
+
+
+TECHNICAL REQUIREMENTS
+Frontend
+
+Technology: React.js / Vue.js / Next.js
+Styling: Tailwind CSS / CSS Modules
+Forms: React Hook Form or similar
+QR Scanning: qrcode.react library for generation
+Charts: Recharts, Chart.js, or Victory
+Responsive: Mobile-first, works on all screen sizes
+
+Backend
+
+Database: Firebase Firestore, MongoDB, or PostgreSQL
+Authentication: JWT, Firebase Auth, or Auth0
+API: RESTful API with proper endpoints for:
+
+Session CRUD
+Attendance marking
+User management
+QR generation
+Analytics
+
+
+
+QR System
+
+Generation: QR Code library (qrcode.react, qrcode library)
+Scanning: Browser-based scanning (QR Scanner API) or native device camera
+Storage: Database record for each QR with metadata
+Validation: Unique session ID, time validation, duplicate prevention
+
+Security
+
+Admin Auth: Secure login with password hashing
+Attendance Validation: Session active check, duplicate prevention
+Data Protection: Secure API endpoints, rate limiting
+User Privacy: Secure storage of member IDs and names
+
+
+COLOR PALETTE EXAMPLE (60-30-10)
+Example for Vibrant Tech Club:
+
+60% Primary: #F5F7FA (light soft background)
+30% Secondary: #6366F1 (vibrant indigo/blue)
+10% Accent: #EC4899 (hot pink/magenta)
+
+Alternative:
+
+60% Primary: #FAFAFA (off-white)
+30% Secondary: #00D9FF (cyan)
+10% Accent: #FF006E (bright magenta)
+
+
+RESPONSIVE DESIGN BREAKPOINTS
+
+Mobile: < 640px
+Tablet: 640px - 1024px
+Desktop: > 1024px
